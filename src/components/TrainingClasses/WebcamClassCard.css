@@ -1,0 +1,30 @@
+.card-body {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.card-stats {
+	display: flex;
+}
+
+.webcam {
+	width: 50%;
+}
+
+.text-red {
+	color: red;
+}
+
+.text-orange {
+	color: orange;
+}
+.text-yellow {
+	color: rgb(195, 168, 13);
+}
+.text-lightgreen {
+	color: yellowgreen;
+}
+.text-darkgreen {
+	color: darkgreen;
+}
