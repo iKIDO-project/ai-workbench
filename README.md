@@ -2,7 +2,7 @@
 
 Eine Web-App, mit der Jugendliche und Lehrende im Browser ein eigenes Bilderkennungsmodell trainieren. So wird erfahrbar, wie maschinelles Lernen funktioniert: Beispiele sammeln, trainieren, testen und das Ergebnis als kleinen Prototyp freigeben.
 
-*English: A browser-based image classification workbench for AI literacy. Learners collect example images via webcam or upload, train a small model on top of MobileNet, test it live and "release" it as a prototype. Built in the iKIDO project; MIT licence.*
+*English: A browser-based image classification workbench for AI literacy. Learners collect example images via webcam or upload, train a small model on top of MobileNet, test it live and "release" it as a prototype. Built in the iKIDO project. Code: MIT licence; texts and documentation: CC BY-SA 4.0.*
 
 ## Ablauf in der App
 
@@ -49,4 +49,8 @@ Entwickelt im Verbundprojekt **iKIDO** (2023–2025) von der Hochschule Stralsun
 
 ## Lizenz
 
-Der Quellcode steht unter der [MIT-Lizenz](LICENSE). Verwendete Bibliotheken haben eigene Lizenzen, darunter TensorFlow.js und das MobileNet-Modell (Apache 2.0) sowie Preact und Vite (MIT).
+Der Quellcode steht unter der [MIT-Lizenz](LICENSE).
+
+Texte und Dokumentation in diesem Repository, etwa diese README, stehen wie die iKIDO-Materialien auf [ikido.info](https://ikido.info) unter der Lizenz [Creative Commons Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.de). Namensnennung: iKIDO-Projekt (Hochschule Stralsund, EIPCM, meredo e.V.).
+
+Ausgenommen sind Dateien Dritter, etwa die Icons in `public/` von [Lucide](https://lucide.dev) (ISC-Lizenz) und das Vite-Logo. Verwendete Bibliotheken haben eigene Lizenzen, darunter TensorFlow.js und das MobileNet-Modell (Apache 2.0) sowie Preact und Vite (MIT).
